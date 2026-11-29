@@ -5,7 +5,7 @@
 A macOS app that opens and closes other apps at times you choose.
 
 Curfew is a setup tool. Open it to change a schedule, then quit. macOS runs the
-schedules through launchd, so Curfew does not stay open in the background.
+schedules through launchd.
 
 ## What it does
 
@@ -22,8 +22,7 @@ by hand.
 ## Permissions
 
 Automation lets Curfew ask an app to quit normally instead of force-quitting
-it. Curfew still works without this permission, and apps set to Force Quit do
-not need it.
+it. Curfew still works without it.
 
 ## Installing
 
@@ -39,16 +38,14 @@ in Terminal:
 xattr -dr com.apple.quarantine /Applications/Curfew.app
 ```
 
-That removes the "downloaded from the internet" flag. It's a standard macOS
-command and worth looking up rather than taking my word for it. After that the
-app opens normally for good.
+That removes the "downloaded from the internet" flag. After that the app opens
+normally.
 
 **Apple silicon only** (M1/M2/M3/M4). It will not run on an Intel Mac.
 
 ## Updates
 
-Curfew checks this repository for updates when it opens. It asks before
-downloading or installing anything.
+Curfew checks this repository for updates when it opens.
 
 ## Source
 
